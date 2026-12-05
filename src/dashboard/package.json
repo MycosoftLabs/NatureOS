@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@azure/cosmos": "^4.0.0",
-    "@azure/identity": "^4.0.0",
+    "@azure/identity": "^4.14.1",
     "@azure/service-bus": "^7.9.0",
     "@headlessui/react": "^1.7.17",
     "@heroicons/react": "^2.0.18",
